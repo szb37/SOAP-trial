@@ -1,0 +1,5 @@
+term,outcome_handling,guesser,est,se,CI_low,CI_high,est_prob,SE_prob,CI_low_prob,CI_high_prob,p
+Intercept,fine_grained,patient,    0.1466,    0.274,   -0.391,    0.684,0.5366,0.0682,0.6646,0.4035, 0.593
+Intercept,coarse_grained,patient,    2.2246,    0.457,    1.329,    3.120,0.9024,0.0402,0.9577,0.7908, 0.000
+Intercept,fine_grained,facilitator,    0.4055,    0.412,   -0.402,    1.213,0.6,0.0989,0.7708,0.4008, 0.325
+Intercept,coarse_grained,facilitator,    1.3863,    0.541,    0.326,    2.446,0.8,0.0865,0.9203,0.5808, 0.010

@@ -1,0 +1,441 @@
+formula,ref_level,measure,did_converge,term,est,se,ci_low,ci_high,p,sig
+max ~ condition,subl_cin_02,INDOSE_facInt,True,Intercept,2.956,0.7,1.583,4.328,0.0,***
+max ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.subl_cin_04],1.523,0.762,0.029,3.017,0.046,*
+max ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_cin_18],4.745,0.741,3.292,6.197,0.0,***
+max ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_bin_25],5.462,0.745,4.002,6.923,0.0,***
+max ~ condition,subl_cin_02,INDOSE_facInt,True,Group Var,1.737,0.661,,,,
+max ~ condition,oral_bin_25,INDOSE_facInt,True,Intercept,8.418,0.511,7.417,9.42,0.0,***
+max ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_02],-5.462,0.745,-6.923,-4.002,0.0,***
+max ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_04],-3.94,0.603,-5.121,-2.758,0.0,***
+max ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.oral_cin_18],-0.718,0.573,-1.84,0.405,0.21,
+max ~ condition,oral_bin_25,INDOSE_facInt,True,Group Var,1.737,0.661,,,,
+max ~ condition,subl_cin_04,INDOSE_facInt,True,Intercept,4.479,0.541,3.419,5.539,0.0,***
+max ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_cin_18],3.222,0.593,2.06,4.383,0.0,***
+max ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_bin_25],3.94,0.603,2.758,5.121,0.0,***
+max ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.subl_cin_02],-1.523,0.762,-3.017,-0.029,0.046,*
+max ~ condition,subl_cin_04,INDOSE_facInt,True,Group Var,1.737,0.661,,,,
+max ~ condition,oral_cin_18,INDOSE_facInt,True,Intercept,7.7,0.499,6.722,8.679,0.0,***
+max ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.oral_bin_25],0.718,0.573,-0.405,1.84,0.21,
+max ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_02],-4.745,0.741,-6.197,-3.292,0.0,***
+max ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_04],-3.222,0.593,-4.383,-2.06,0.0,***
+max ~ condition,oral_cin_18,INDOSE_facInt,True,Group Var,1.737,0.661,,,,
+auc ~ condition,oral_cin_18,INDOSE_facInt,True,Intercept,1376.839,112.513,1156.318,1597.36,0.0,***
+auc ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.oral_bin_25],198.953,100.852,1.287,396.619,0.049,*
+auc ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_02],-880.846,130.927,-1137.459,-624.233,0.0,***
+auc ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_04],-719.975,103.963,-923.739,-516.211,0.0,***
+auc ~ condition,oral_cin_18,INDOSE_facInt,True,Group Var,147751.817,266.416,,,,
+auc ~ condition,subl_cin_04,INDOSE_facInt,True,Intercept,656.864,118.81,424.0,889.729,0.0,***
+auc ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_cin_18],719.975,103.963,516.211,923.739,0.0,***
+auc ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_bin_25],918.928,106.025,711.123,1126.732,0.0,***
+auc ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.subl_cin_02],-160.871,134.838,-425.149,103.407,0.233,
+auc ~ condition,subl_cin_04,INDOSE_facInt,True,Group Var,147751.817,266.416,,,,
+auc ~ condition,oral_bin_25,INDOSE_facInt,True,Intercept,1575.792,114.297,1351.774,1799.81,0.0,***
+auc ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_02],-1079.799,131.588,-1337.706,-821.891,0.0,***
+auc ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_04],-918.928,106.025,-1126.732,-711.123,0.0,***
+auc ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.oral_cin_18],-198.953,100.852,-396.619,-1.287,0.049,*
+auc ~ condition,oral_bin_25,INDOSE_facInt,True,Group Var,147751.817,266.416,,,,
+auc ~ condition,subl_cin_02,INDOSE_facInt,True,Intercept,495.993,142.796,216.118,775.868,0.001,**
+auc ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.subl_cin_04],160.871,134.838,-103.407,425.149,0.233,
+auc ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_cin_18],880.846,130.927,624.233,1137.459,0.0,***
+auc ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_bin_25],1079.799,131.588,821.891,1337.706,0.0,***
+auc ~ condition,subl_cin_02,INDOSE_facInt,True,Group Var,147751.817,266.416,,,,
+t2max ~ condition,subl_cin_02,INDOSE_facInt,True,Intercept,1.232,0.32,0.605,1.858,0.0,***
+t2max ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.subl_cin_04],0.331,0.377,-0.409,1.071,0.381,
+t2max ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_cin_18],0.724,0.365,0.01,1.439,0.047,*
+t2max ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_bin_25],0.495,0.37,-0.23,1.22,0.181,
+t2max ~ condition,subl_cin_02,INDOSE_facInt,True,Group Var,0.141,0.2,,,,
+t2max ~ condition,oral_bin_25,INDOSE_facInt,True,Intercept,1.727,0.222,1.291,2.163,0.0,***
+t2max ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_02],-0.495,0.37,-1.22,0.23,0.181,
+t2max ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_04],-0.164,0.298,-0.749,0.421,0.582,
+t2max ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.oral_cin_18],0.23,0.285,-0.329,0.788,0.421,
+t2max ~ condition,oral_bin_25,INDOSE_facInt,True,Group Var,0.141,0.2,,,,
+t2max ~ condition,subl_cin_04,INDOSE_facInt,True,Intercept,1.563,0.236,1.101,2.024,0.0,***
+t2max ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_cin_18],0.394,0.294,-0.183,0.97,0.181,
+t2max ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_bin_25],0.164,0.298,-0.421,0.749,0.582,
+t2max ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.subl_cin_02],-0.331,0.377,-1.071,0.409,0.381,
+t2max ~ condition,subl_cin_04,INDOSE_facInt,True,Group Var,0.141,0.2,,,,
+t2max ~ condition,oral_cin_18,INDOSE_facInt,True,Intercept,1.956,0.216,1.534,2.379,0.0,***
+t2max ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.oral_bin_25],-0.23,0.285,-0.788,0.329,0.421,
+t2max ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_02],-0.724,0.365,-1.439,-0.01,0.047,*
+t2max ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_04],-0.394,0.294,-0.97,0.183,0.181,
+t2max ~ condition,oral_cin_18,INDOSE_facInt,True,Group Var,0.141,0.2,,,,
+spd ~ condition,oral_cin_18,INDOSE_facInt,True,Intercept,4.836,0.551,3.755,5.917,0.0,***
+spd ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.oral_bin_25],1.18,0.719,-0.229,2.59,0.101,
+spd ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_02],-2.214,0.922,-4.021,-0.407,0.016,*
+spd ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_04],-1.833,0.743,-3.289,-0.376,0.014,*
+spd ~ condition,oral_cin_18,INDOSE_facInt,True,Group Var,1.035,0.468,,,,
+spd ~ condition,subl_cin_04,INDOSE_facInt,True,Intercept,3.004,0.602,1.824,4.183,0.0,***
+spd ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_cin_18],1.833,0.743,0.376,3.289,0.014,*
+spd ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_bin_25],3.013,0.756,1.531,4.495,0.0,***
+spd ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.subl_cin_02],-0.382,0.949,-2.242,1.478,0.688,
+spd ~ condition,subl_cin_04,INDOSE_facInt,True,Group Var,1.035,0.468,,,,
+spd ~ condition,oral_bin_25,INDOSE_facInt,True,Intercept,6.017,0.567,4.906,7.128,0.0,***
+spd ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_02],-3.394,0.93,-5.217,-1.572,0.0,***
+spd ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_04],-3.013,0.756,-4.495,-1.531,0.0,***
+spd ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.oral_cin_18],-1.18,0.719,-2.59,0.229,0.101,
+spd ~ condition,oral_bin_25,INDOSE_facInt,True,Group Var,1.035,0.468,,,,
+spd ~ condition,subl_cin_02,INDOSE_facInt,True,Intercept,2.622,0.812,1.03,4.214,0.001,**
+spd ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.subl_cin_04],0.382,0.949,-1.478,2.242,0.688,
+spd ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_cin_18],2.214,0.922,0.407,4.021,0.016,*
+spd ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_bin_25],3.394,0.93,1.572,5.217,0.0,***
+spd ~ condition,subl_cin_02,INDOSE_facInt,True,Group Var,1.035,0.468,,,,
+tmax ~ condition,subl_cin_02,INDOSE_facInt,True,Intercept,-0.041,0.545,-1.109,1.026,0.939,
+tmax ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.subl_cin_04],0.145,0.636,-1.102,1.393,0.819,
+tmax ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_cin_18],0.588,0.614,-0.616,1.792,0.338,
+tmax ~ condition,subl_cin_02,INDOSE_facInt,True,condition[T.oral_bin_25],2.276,0.616,1.068,3.483,0.0,***
+tmax ~ condition,subl_cin_02,INDOSE_facInt,True,Group Var,0.562,0.413,,,,
+tmax ~ condition,oral_bin_25,INDOSE_facInt,True,Intercept,2.234,0.383,1.484,2.985,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_02],-2.276,0.616,-3.483,-1.068,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.subl_cin_04],-2.13,0.505,-3.121,-1.14,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_facInt,True,condition[T.oral_cin_18],-1.687,0.478,-2.625,-0.75,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_facInt,True,Group Var,0.562,0.413,,,,
+tmax ~ condition,subl_cin_04,INDOSE_facInt,True,Intercept,0.104,0.412,-0.703,0.911,0.801,
+tmax ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_cin_18],0.443,0.493,-0.524,1.41,0.369,
+tmax ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.oral_bin_25],2.13,0.505,1.14,3.121,0.0,***
+tmax ~ condition,subl_cin_04,INDOSE_facInt,True,condition[T.subl_cin_02],-0.145,0.636,-1.393,1.102,0.819,
+tmax ~ condition,subl_cin_04,INDOSE_facInt,True,Group Var,0.562,0.413,,,,
+tmax ~ condition,oral_cin_18,INDOSE_facInt,True,Intercept,0.547,0.375,-0.188,1.282,0.145,
+tmax ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.oral_bin_25],1.687,0.478,0.75,2.625,0.0,***
+tmax ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_02],-0.588,0.614,-1.792,0.616,0.338,
+tmax ~ condition,oral_cin_18,INDOSE_facInt,True,condition[T.subl_cin_04],-0.443,0.493,-1.41,0.524,0.369,
+tmax ~ condition,oral_cin_18,INDOSE_facInt,True,Group Var,0.562,0.413,,,,
+max ~ condition,oral_cin_18,INDOSE_patInt,True,Intercept,8.537,0.489,7.579,9.495,0.0,***
+max ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.oral_bin_25],0.06,0.52,-0.96,1.08,0.908,
+max ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_02],-5.235,0.674,-6.556,-3.913,0.0,***
+max ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_04],-4.481,0.537,-5.533,-3.429,0.0,***
+max ~ condition,oral_cin_18,INDOSE_patInt,True,Group Var,2.067,0.77,,,,
+max ~ condition,subl_cin_04,INDOSE_patInt,True,Intercept,4.056,0.523,3.03,5.082,0.0,***
+max ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_cin_18],4.481,0.537,3.429,5.533,0.0,***
+max ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_bin_25],4.541,0.547,3.469,5.613,0.0,***
+max ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.subl_cin_02],-0.753,0.695,-2.116,0.61,0.279,
+max ~ condition,subl_cin_04,INDOSE_patInt,True,Group Var,2.067,0.77,,,,
+max ~ condition,oral_bin_25,INDOSE_patInt,True,Intercept,8.597,0.499,7.619,9.575,0.0,***
+max ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_02],-5.294,0.678,-6.624,-3.965,0.0,***
+max ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_04],-4.541,0.547,-5.613,-3.469,0.0,***
+max ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.oral_cin_18],-0.06,0.52,-1.08,0.96,0.908,
+max ~ condition,oral_bin_25,INDOSE_patInt,True,Group Var,2.067,0.77,,,,
+max ~ condition,subl_cin_02,INDOSE_patInt,True,Intercept,3.303,0.663,2.004,4.601,0.0,***
+max ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.subl_cin_04],0.753,0.695,-0.61,2.116,0.279,
+max ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_cin_18],5.235,0.674,3.913,6.556,0.0,***
+max ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_bin_25],5.294,0.678,3.965,6.624,0.0,***
+max ~ condition,subl_cin_02,INDOSE_patInt,True,Group Var,2.067,0.77,,,,
+auc ~ condition,subl_cin_02,INDOSE_patInt,True,Intercept,456.393,160.006,142.787,769.999,0.004,**
+auc ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.subl_cin_04],154.257,147.987,-135.793,444.307,0.297,
+auc ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_cin_18],1109.934,143.648,828.39,1391.479,0.0,***
+auc ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_bin_25],1152.871,144.452,869.749,1435.992,0.0,***
+auc ~ condition,subl_cin_02,INDOSE_patInt,True,Group Var,198540.66,314.234,,,,
+auc ~ condition,oral_bin_25,INDOSE_patInt,True,Intercept,1609.264,129.634,1355.186,1863.341,0.0,***
+auc ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_02],-1152.871,144.452,-1435.992,-869.749,0.0,***
+auc ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_04],-998.614,116.128,-1226.222,-771.006,0.0,***
+auc ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.oral_cin_18],-42.937,110.644,-259.795,173.922,0.698,
+auc ~ condition,oral_bin_25,INDOSE_patInt,True,Group Var,198540.66,314.234,,,,
+auc ~ condition,subl_cin_04,INDOSE_patInt,True,Intercept,610.65,134.109,347.801,873.499,0.0,***
+auc ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_cin_18],955.677,113.806,732.621,1178.734,0.0,***
+auc ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_bin_25],998.614,116.128,771.006,1226.222,0.0,***
+auc ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.subl_cin_02],-154.257,147.987,-444.307,135.793,0.297,
+auc ~ condition,subl_cin_04,INDOSE_patInt,True,Group Var,198540.66,314.234,,,,
+auc ~ condition,oral_cin_18,INDOSE_patInt,True,Intercept,1566.327,127.713,1316.014,1816.64,0.0,***
+auc ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.oral_bin_25],42.937,110.644,-173.922,259.795,0.698,
+auc ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_02],-1109.934,143.648,-1391.479,-828.39,0.0,***
+auc ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_04],-955.677,113.806,-1178.734,-732.621,0.0,***
+auc ~ condition,oral_cin_18,INDOSE_patInt,True,Group Var,198540.66,314.234,,,,
+t2max ~ condition,oral_cin_18,INDOSE_patInt,True,Intercept,1.707,0.18,1.355,2.059,0.0,***
+t2max ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.oral_bin_25],-0.245,0.247,-0.73,0.24,0.322,
+t2max ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_02],-0.416,0.315,-1.033,0.202,0.187,
+t2max ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_04],-0.289,0.256,-0.79,0.212,0.258,
+t2max ~ condition,oral_cin_18,INDOSE_patInt,True,Group Var,0.051,0.125,,,,
+t2max ~ condition,subl_cin_04,INDOSE_patInt,True,Intercept,1.418,0.197,1.033,1.804,0.0,***
+t2max ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_cin_18],0.289,0.256,-0.212,0.79,0.258,
+t2max ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_bin_25],0.044,0.259,-0.464,0.552,0.866,
+t2max ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.subl_cin_02],-0.127,0.325,-0.764,0.51,0.697,
+t2max ~ condition,subl_cin_04,INDOSE_patInt,True,Group Var,0.051,0.125,,,,
+t2max ~ condition,oral_bin_25,INDOSE_patInt,True,Intercept,1.462,0.185,1.099,1.825,0.0,***
+t2max ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_02],-0.17,0.319,-0.795,0.454,0.593,
+t2max ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_04],-0.044,0.259,-0.552,0.464,0.866,
+t2max ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.oral_cin_18],0.245,0.247,-0.24,0.73,0.322,
+t2max ~ condition,oral_bin_25,INDOSE_patInt,True,Group Var,0.051,0.125,,,,
+t2max ~ condition,subl_cin_02,INDOSE_patInt,True,Intercept,1.292,0.27,0.763,1.82,0.0,***
+t2max ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.subl_cin_04],0.127,0.325,-0.51,0.764,0.697,
+t2max ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_cin_18],0.416,0.315,-0.202,1.033,0.187,
+t2max ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_bin_25],0.17,0.319,-0.454,0.795,0.593,
+t2max ~ condition,subl_cin_02,INDOSE_patInt,True,Group Var,0.051,0.125,,,,
+spd ~ condition,subl_cin_02,INDOSE_patInt,True,Intercept,2.489,1.28,-0.019,4.997,0.052,
+spd ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.subl_cin_04],0.49,1.494,-2.438,3.417,0.743,
+spd ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_cin_18],4.392,1.449,1.552,7.231,0.002,**
+spd ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_bin_25],5.143,1.459,2.283,8.003,0.0,***
+spd ~ condition,subl_cin_02,INDOSE_patInt,True,Group Var,2.717,0.762,,,,
+spd ~ condition,oral_bin_25,INDOSE_patInt,True,Intercept,7.632,0.896,5.875,9.388,0.0,***
+spd ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_02],-5.143,1.459,-8.003,-2.283,0.0,***
+spd ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_04],-4.654,1.188,-6.982,-2.325,0.0,***
+spd ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.oral_cin_18],-0.752,1.131,-2.969,1.465,0.506,
+spd ~ condition,oral_bin_25,INDOSE_patInt,True,Group Var,2.717,0.762,,,,
+spd ~ condition,subl_cin_04,INDOSE_patInt,True,Intercept,2.978,0.95,1.115,4.841,0.002,**
+spd ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_cin_18],3.902,1.168,1.612,6.192,0.001,**
+spd ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_bin_25],4.654,1.188,2.325,6.982,0.0,***
+spd ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.subl_cin_02],-0.49,1.494,-3.417,2.438,0.743,
+spd ~ condition,subl_cin_04,INDOSE_patInt,True,Group Var,2.717,0.762,,,,
+spd ~ condition,oral_cin_18,INDOSE_patInt,True,Intercept,6.88,0.872,5.171,8.589,0.0,***
+spd ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.oral_bin_25],0.752,1.131,-1.465,2.969,0.506,
+spd ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_02],-4.392,1.449,-7.231,-1.552,0.002,**
+spd ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_04],-3.902,1.168,-6.192,-1.612,0.001,**
+spd ~ condition,oral_cin_18,INDOSE_patInt,True,Group Var,2.717,0.762,,,,
+tmax ~ condition,oral_cin_18,INDOSE_patInt,True,Intercept,1.952,0.536,0.902,3.002,0.0,***
+tmax ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.oral_bin_25],1.493,0.643,0.233,2.754,0.02,*
+tmax ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_02],-2.031,0.83,-3.658,-0.403,0.014,*
+tmax ~ condition,oral_cin_18,INDOSE_patInt,True,condition[T.subl_cin_04],-1.88,0.664,-3.181,-0.58,0.005,**
+tmax ~ condition,oral_cin_18,INDOSE_patInt,True,Group Var,1.653,0.65,,,,
+tmax ~ condition,subl_cin_04,INDOSE_patInt,True,Intercept,0.072,0.58,-1.064,1.208,0.902,
+tmax ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_cin_18],1.88,0.664,0.58,3.181,0.005,**
+tmax ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.oral_bin_25],3.374,0.676,2.049,4.698,0.0,***
+tmax ~ condition,subl_cin_04,INDOSE_patInt,True,condition[T.subl_cin_02],-0.15,0.856,-1.827,1.526,0.86,
+tmax ~ condition,subl_cin_04,INDOSE_patInt,True,Group Var,1.653,0.65,,,,
+tmax ~ condition,oral_bin_25,INDOSE_patInt,True,Intercept,3.445,0.548,2.371,4.52,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_02],-3.524,0.835,-5.16,-1.888,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.subl_cin_04],-3.374,0.676,-4.698,-2.049,0.0,***
+tmax ~ condition,oral_bin_25,INDOSE_patInt,True,condition[T.oral_cin_18],-1.493,0.643,-2.754,-0.233,0.02,*
+tmax ~ condition,oral_bin_25,INDOSE_patInt,True,Group Var,1.653,0.65,,,,
+tmax ~ condition,subl_cin_02,INDOSE_patInt,True,Intercept,-0.079,0.763,-1.574,1.416,0.918,
+tmax ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.subl_cin_04],0.15,0.856,-1.526,1.827,0.86,
+tmax ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_cin_18],2.031,0.83,0.403,3.658,0.014,*
+tmax ~ condition,subl_cin_02,INDOSE_patInt,True,condition[T.oral_bin_25],3.524,0.835,1.888,5.16,0.0,***
+tmax ~ condition,subl_cin_02,INDOSE_patInt,True,Group Var,1.653,0.65,,,,
+max ~ condition,subl_cin_02,VITALS_hr,True,Intercept,87.965,3.394,81.313,94.616,0.0,***
+max ~ condition,subl_cin_02,VITALS_hr,True,condition[T.subl_cin_04],-1.051,2.853,-6.642,4.54,0.713,
+max ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_cin_18],3.639,2.772,-1.794,9.073,0.189,
+max ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_bin_25],5.793,2.843,0.221,11.365,0.042,*
+max ~ condition,subl_cin_02,VITALS_hr,True,Group Var,110.883,8.445,,,,
+max ~ condition,oral_bin_25,VITALS_hr,True,Intercept,93.758,2.892,88.09,99.426,0.0,***
+max ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_02],-5.793,2.843,-11.365,-0.221,0.042,*
+max ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_04],-6.844,2.289,-11.331,-2.357,0.003,**
+max ~ condition,oral_bin_25,VITALS_hr,True,condition[T.oral_cin_18],-2.153,2.178,-6.423,2.116,0.323,
+max ~ condition,oral_bin_25,VITALS_hr,True,Group Var,110.883,8.445,,,,
+max ~ condition,subl_cin_04,VITALS_hr,True,Intercept,86.914,2.941,81.15,92.678,0.0,***
+max ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_cin_18],4.69,2.19,0.398,8.982,0.032,*
+max ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_bin_25],6.844,2.289,2.357,11.331,0.003,**
+max ~ condition,subl_cin_04,VITALS_hr,True,condition[T.subl_cin_02],1.051,2.853,-4.54,6.642,0.713,
+max ~ condition,subl_cin_04,VITALS_hr,True,Group Var,110.883,8.445,,,,
+max ~ condition,oral_cin_18,VITALS_hr,True,Intercept,91.604,2.831,86.056,97.152,0.0,***
+max ~ condition,oral_cin_18,VITALS_hr,True,condition[T.oral_bin_25],2.153,2.178,-2.116,6.423,0.323,
+max ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_02],-3.639,2.772,-9.073,1.794,0.189,
+max ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_04],-4.69,2.19,-8.982,-0.398,0.032,*
+max ~ condition,oral_cin_18,VITALS_hr,True,Group Var,110.883,8.445,,,,
+auc ~ condition,oral_cin_18,VITALS_hr,True,Intercept,22983.83,732.909,21547.355,24420.305,0.0,***
+auc ~ condition,oral_cin_18,VITALS_hr,True,condition[T.oral_bin_25],515.787,529.081,-521.192,1552.766,0.33,
+auc ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_02],-1019.821,673.709,-2340.266,300.625,0.13,
+auc ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_04],-939.042,532.167,-1982.071,103.988,0.078,
+auc ~ condition,oral_cin_18,VITALS_hr,True,Group Var,7772831.59,2379.092,,,,
+auc ~ condition,subl_cin_04,VITALS_hr,True,Intercept,22044.788,758.338,20558.474,23531.102,0.0,***
+auc ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_cin_18],939.042,532.167,-103.988,1982.071,0.078,
+auc ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_bin_25],1454.829,555.806,365.468,2544.189,0.009,**
+auc ~ condition,subl_cin_04,VITALS_hr,True,condition[T.subl_cin_02],-80.779,693.673,-1440.354,1278.795,0.907,
+auc ~ condition,subl_cin_04,VITALS_hr,True,Group Var,7772831.59,2379.092,,,,
+auc ~ condition,oral_bin_25,VITALS_hr,True,Intercept,23499.617,747.221,22035.09,24964.144,0.0,***
+auc ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_02],-1535.608,690.897,-2889.741,-181.475,0.026,*
+auc ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_04],-1454.829,555.806,-2544.189,-365.468,0.009,**
+auc ~ condition,oral_bin_25,VITALS_hr,True,condition[T.oral_cin_18],-515.787,529.081,-1552.766,521.192,0.33,
+auc ~ condition,oral_bin_25,VITALS_hr,True,Group Var,7772831.59,2379.092,,,,
+auc ~ condition,subl_cin_02,VITALS_hr,True,Intercept,21964.009,862.953,20272.652,23655.366,0.0,***
+auc ~ condition,subl_cin_02,VITALS_hr,True,condition[T.subl_cin_04],80.779,693.673,-1278.795,1440.354,0.907,
+auc ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_cin_18],1019.821,673.709,-300.625,2340.266,0.13,
+auc ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_bin_25],1535.608,690.897,181.475,2889.741,0.026,*
+auc ~ condition,subl_cin_02,VITALS_hr,True,Group Var,7772831.59,2379.092,,,,
+t2max ~ condition,subl_cin_02,VITALS_hr,True,Intercept,1.883,0.551,0.804,2.962,0.001,**
+t2max ~ condition,subl_cin_02,VITALS_hr,True,condition[T.subl_cin_04],0.928,0.664,-0.374,2.23,0.162,
+t2max ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_cin_18],0.205,0.648,-1.065,1.475,0.752,
+t2max ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_bin_25],0.242,0.655,-1.041,1.525,0.712,
+t2max ~ condition,subl_cin_02,VITALS_hr,True,Group Var,0.145,0.223,,,,
+t2max ~ condition,oral_bin_25,VITALS_hr,True,Intercept,2.125,0.384,1.372,2.878,0.0,***
+t2max ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_02],-0.242,0.655,-1.525,1.041,0.712,
+t2max ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_04],0.686,0.537,-0.366,1.738,0.201,
+t2max ~ condition,oral_bin_25,VITALS_hr,True,condition[T.oral_cin_18],-0.037,0.514,-1.044,0.97,0.943,
+t2max ~ condition,oral_bin_25,VITALS_hr,True,Group Var,0.145,0.223,,,,
+t2max ~ condition,subl_cin_04,VITALS_hr,True,Intercept,2.811,0.396,2.036,3.587,0.0,***
+t2max ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_cin_18],-0.723,0.521,-1.744,0.298,0.165,
+t2max ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_bin_25],-0.686,0.537,-1.738,0.366,0.201,
+t2max ~ condition,subl_cin_04,VITALS_hr,True,condition[T.subl_cin_02],-0.928,0.664,-2.23,0.374,0.162,
+t2max ~ condition,subl_cin_04,VITALS_hr,True,Group Var,0.145,0.223,,,,
+t2max ~ condition,oral_cin_18,VITALS_hr,True,Intercept,2.088,0.361,1.38,2.797,0.0,***
+t2max ~ condition,oral_cin_18,VITALS_hr,True,condition[T.oral_bin_25],0.037,0.514,-0.97,1.044,0.943,
+t2max ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_02],-0.205,0.648,-1.475,1.065,0.752,
+t2max ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_04],0.723,0.521,-0.298,1.744,0.165,
+t2max ~ condition,oral_cin_18,VITALS_hr,True,Group Var,0.145,0.223,,,,
+spd ~ condition,oral_cin_18,VITALS_hr,True,Intercept,79.341,20.63,38.907,119.775,0.0,***
+spd ~ condition,oral_cin_18,VITALS_hr,True,condition[T.oral_bin_25],-7.546,28.592,-63.585,48.492,0.792,
+spd ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_02],46.575,35.907,-23.802,116.953,0.195,
+spd ~ condition,oral_cin_18,VITALS_hr,True,condition[T.subl_cin_04],-8.149,29.041,-65.069,48.771,0.779,
+spd ~ condition,oral_cin_18,VITALS_hr,True,Group Var,838.428,14.445,,,,
+spd ~ condition,subl_cin_04,VITALS_hr,True,Intercept,71.192,22.579,26.939,115.445,0.002,**
+spd ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_cin_18],8.149,29.041,-48.771,65.069,0.779,
+spd ~ condition,subl_cin_04,VITALS_hr,True,condition[T.oral_bin_25],0.603,29.927,-58.054,59.259,0.984,
+spd ~ condition,subl_cin_04,VITALS_hr,True,condition[T.subl_cin_02],54.724,36.888,-17.574,127.023,0.138,
+spd ~ condition,subl_cin_04,VITALS_hr,True,Group Var,838.428,14.445,,,,
+spd ~ condition,oral_bin_25,VITALS_hr,True,Intercept,71.795,21.876,28.918,114.671,0.001,**
+spd ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_02],54.122,36.529,-17.473,125.717,0.138,
+spd ~ condition,oral_bin_25,VITALS_hr,True,condition[T.subl_cin_04],-0.603,29.927,-59.259,58.054,0.984,
+spd ~ condition,oral_bin_25,VITALS_hr,True,condition[T.oral_cin_18],7.546,28.592,-48.492,63.585,0.792,
+spd ~ condition,oral_bin_25,VITALS_hr,True,Group Var,838.428,14.445,,,,
+spd ~ condition,subl_cin_02,VITALS_hr,True,Intercept,125.916,30.892,65.37,186.463,0.0,***
+spd ~ condition,subl_cin_02,VITALS_hr,True,condition[T.subl_cin_04],-54.724,36.888,-127.023,17.574,0.138,
+spd ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_cin_18],-46.575,35.907,-116.953,23.802,0.195,
+spd ~ condition,subl_cin_02,VITALS_hr,True,condition[T.oral_bin_25],-54.122,36.529,-125.717,17.473,0.138,
+spd ~ condition,subl_cin_02,VITALS_hr,True,Group Var,838.428,14.445,,,,
+max ~ condition,subl_cin_02,VITALS_dia,True,Intercept,85.068,2.459,80.249,89.887,0.0,***
+max ~ condition,subl_cin_02,VITALS_dia,True,condition[T.subl_cin_04],0.659,1.949,-3.162,4.479,0.735,
+max ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_cin_18],5.096,1.897,1.378,8.813,0.007,**
+max ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_bin_25],6.085,1.946,2.271,9.899,0.002,**
+max ~ condition,subl_cin_02,VITALS_dia,True,Group Var,64.125,6.992,,,,
+max ~ condition,oral_bin_25,VITALS_dia,True,Intercept,91.153,2.135,86.969,95.337,0.0,***
+max ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_02],-6.085,1.946,-9.899,-2.271,0.002,**
+max ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_04],-5.426,1.562,-8.487,-2.364,0.001,**
+max ~ condition,oral_bin_25,VITALS_dia,True,condition[T.oral_cin_18],-0.989,1.489,-3.908,1.93,0.507,
+max ~ condition,oral_bin_25,VITALS_dia,True,Group Var,64.125,6.992,,,,
+max ~ condition,subl_cin_04,VITALS_dia,True,Intercept,85.727,2.163,81.487,89.967,0.0,***
+max ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_cin_18],4.437,1.495,1.506,7.368,0.003,**
+max ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_bin_25],5.426,1.562,2.364,8.487,0.001,**
+max ~ condition,subl_cin_04,VITALS_dia,True,condition[T.subl_cin_02],-0.659,1.949,-4.479,3.162,0.735,
+max ~ condition,subl_cin_04,VITALS_dia,True,Group Var,64.125,6.992,,,,
+max ~ condition,oral_cin_18,VITALS_dia,True,Intercept,90.164,2.095,86.057,94.271,0.0,***
+max ~ condition,oral_cin_18,VITALS_dia,True,condition[T.oral_bin_25],0.989,1.489,-1.93,3.908,0.507,
+max ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_02],-5.096,1.897,-8.813,-1.378,0.007,**
+max ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_04],-4.437,1.495,-7.368,-1.506,0.003,**
+max ~ condition,oral_cin_18,VITALS_dia,True,Group Var,64.125,6.992,,,,
+auc ~ condition,oral_cin_18,VITALS_dia,True,Intercept,22559.503,524.615,21531.277,23587.729,0.0,***
+auc ~ condition,oral_cin_18,VITALS_dia,True,condition[T.oral_bin_25],232.228,311.274,-377.859,842.314,0.456,
+auc ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_02],-1627.232,396.136,-2403.645,-850.82,0.0,***
+auc ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_04],-1397.511,312.087,-2009.19,-785.831,0.0,***
+auc ~ condition,oral_cin_18,VITALS_dia,True,Group Var,4388457.706,2209.028,,,,
+auc ~ condition,subl_cin_04,VITALS_dia,True,Intercept,21161.993,536.587,20110.301,22213.685,0.0,***
+auc ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_cin_18],1397.511,312.087,785.831,2009.19,0.0,***
+auc ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_bin_25],1629.738,326.207,990.385,2269.091,0.0,***
+auc ~ condition,subl_cin_04,VITALS_dia,True,condition[T.subl_cin_02],-229.722,407.063,-1027.55,568.106,0.573,
+auc ~ condition,subl_cin_04,VITALS_dia,True,Group Var,4388457.706,2209.028,,,,
+auc ~ condition,oral_bin_25,VITALS_dia,True,Intercept,22791.731,531.551,21749.91,23833.552,0.0,***
+auc ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_02],-1859.46,406.49,-2656.167,-1062.753,0.0,***
+auc ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_04],-1629.738,326.207,-2269.091,-990.385,0.0,***
+auc ~ condition,oral_bin_25,VITALS_dia,True,condition[T.oral_cin_18],-232.228,311.274,-842.314,377.859,0.456,
+auc ~ condition,oral_bin_25,VITALS_dia,True,Group Var,4388457.706,2209.028,,,,
+auc ~ condition,subl_cin_02,VITALS_dia,True,Intercept,20932.271,589.467,19776.936,22087.606,0.0,***
+auc ~ condition,subl_cin_02,VITALS_dia,True,condition[T.subl_cin_04],229.722,407.063,-568.106,1027.55,0.573,
+auc ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_cin_18],1627.232,396.136,850.82,2403.645,0.0,***
+auc ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_bin_25],1859.46,406.49,1062.753,2656.167,0.0,***
+auc ~ condition,subl_cin_02,VITALS_dia,True,Group Var,4388457.706,2209.028,,,,
+t2max ~ condition,subl_cin_02,VITALS_dia,True,Intercept,1.296,0.45,0.414,2.178,0.004,**
+t2max ~ condition,subl_cin_02,VITALS_dia,True,condition[T.subl_cin_04],0.453,0.53,-0.586,1.491,0.393,
+t2max ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_cin_18],0.367,0.514,-0.64,1.375,0.475,
+t2max ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_bin_25],1.094,0.526,0.064,2.125,0.037,*
+t2max ~ condition,subl_cin_02,VITALS_dia,True,Group Var,0.28,0.248,,,,
+t2max ~ condition,oral_bin_25,VITALS_dia,True,Intercept,2.39,0.322,1.758,3.022,0.0,***
+t2max ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_02],-1.094,0.526,-2.125,-0.064,0.037,*
+t2max ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_04],-0.642,0.431,-1.486,0.203,0.136,
+t2max ~ condition,oral_bin_25,VITALS_dia,True,condition[T.oral_cin_18],-0.727,0.411,-1.532,0.077,0.077,
+t2max ~ condition,oral_bin_25,VITALS_dia,True,Group Var,0.28,0.248,,,,
+t2max ~ condition,subl_cin_04,VITALS_dia,True,Intercept,1.749,0.334,1.095,2.402,0.0,***
+t2max ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_cin_18],-0.085,0.415,-0.9,0.729,0.837,
+t2max ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_bin_25],0.642,0.431,-0.203,1.486,0.136,
+t2max ~ condition,subl_cin_04,VITALS_dia,True,condition[T.subl_cin_02],-0.453,0.53,-1.491,0.586,0.393,
+t2max ~ condition,subl_cin_04,VITALS_dia,True,Group Var,0.28,0.248,,,,
+t2max ~ condition,oral_cin_18,VITALS_dia,True,Intercept,1.663,0.305,1.065,2.262,0.0,***
+t2max ~ condition,oral_cin_18,VITALS_dia,True,condition[T.oral_bin_25],0.727,0.411,-0.077,1.532,0.077,
+t2max ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_02],-0.367,0.514,-1.375,0.64,0.475,
+t2max ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_04],0.085,0.415,-0.729,0.9,0.837,
+t2max ~ condition,oral_cin_18,VITALS_dia,True,Group Var,0.28,0.248,,,,
+spd ~ condition,oral_cin_18,VITALS_dia,True,Intercept,88.933,21.878,46.053,131.814,0.0,***
+spd ~ condition,oral_cin_18,VITALS_dia,True,condition[T.oral_bin_25],-10.465,30.261,-69.776,48.845,0.729,
+spd ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_02],117.848,37.758,43.844,191.852,0.002,**
+spd ~ condition,oral_cin_18,VITALS_dia,True,condition[T.subl_cin_04],-4.552,30.648,-64.62,55.516,0.882,
+spd ~ condition,oral_cin_18,VITALS_dia,True,Group Var,1009.283,14.839,,,,
+spd ~ condition,subl_cin_04,VITALS_dia,True,Intercept,84.381,23.94,37.459,131.304,0.0,***
+spd ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_cin_18],4.552,30.648,-55.516,64.62,0.882,
+spd ~ condition,subl_cin_04,VITALS_dia,True,condition[T.oral_bin_25],-5.914,31.766,-68.173,56.346,0.852,
+spd ~ condition,subl_cin_04,VITALS_dia,True,condition[T.subl_cin_02],122.4,38.918,46.122,198.678,0.002,**
+spd ~ condition,subl_cin_04,VITALS_dia,True,Group Var,1009.283,14.839,,,,
+spd ~ condition,oral_bin_25,VITALS_dia,True,Intercept,78.468,23.246,32.906,124.03,0.001,**
+spd ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_02],128.313,38.607,52.644,203.982,0.001,**
+spd ~ condition,oral_bin_25,VITALS_dia,True,condition[T.subl_cin_04],5.914,31.766,-56.346,68.173,0.852,
+spd ~ condition,oral_bin_25,VITALS_dia,True,condition[T.oral_cin_18],10.465,30.261,-48.845,69.776,0.729,
+spd ~ condition,oral_bin_25,VITALS_dia,True,Group Var,1009.283,14.839,,,,
+spd ~ condition,subl_cin_02,VITALS_dia,True,Intercept,206.781,32.538,143.007,270.555,0.0,***
+spd ~ condition,subl_cin_02,VITALS_dia,True,condition[T.subl_cin_04],-122.4,38.918,-198.678,-46.122,0.002,**
+spd ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_cin_18],-117.848,37.758,-191.852,-43.844,0.002,**
+spd ~ condition,subl_cin_02,VITALS_dia,True,condition[T.oral_bin_25],-128.313,38.607,-203.982,-52.644,0.001,**
+spd ~ condition,subl_cin_02,VITALS_dia,True,Group Var,1009.283,14.839,,,,
+max ~ condition,subl_cin_02,VITALS_sys,True,Intercept,135.951,4.019,128.073,143.829,0.0,***
+max ~ condition,subl_cin_02,VITALS_sys,True,condition[T.subl_cin_04],-1.582,3.321,-8.091,4.928,0.634,
+max ~ condition,subl_cin_02,VITALS_sys,True,condition[T.oral_cin_18],7.892,3.232,1.557,14.227,0.015,*
+max ~ condition,subl_cin_02,VITALS_sys,True,condition[T.oral_bin_25],8.547,3.314,2.051,15.043,0.01,*
+max ~ condition,subl_cin_02,VITALS_sys,True,Group Var,159.46,10.685,,,,
+max ~ condition,oral_bin_25,VITALS_sys,True,Intercept,144.498,3.441,137.755,151.242,0.0,***
+max ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_02],-8.547,3.314,-15.043,-2.051,0.01,*
+max ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_04],-10.129,2.663,-15.348,-4.91,0.0,***
+max ~ condition,oral_bin_25,VITALS_sys,True,condition[T.oral_cin_18],-0.656,2.537,-5.628,4.317,0.796,
+max ~ condition,oral_bin_25,VITALS_sys,True,Group Var,159.46,10.685,,,,
+max ~ condition,subl_cin_04,VITALS_sys,True,Intercept,134.37,3.495,127.519,141.22,0.0,***
+max ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_cin_18],9.473,2.551,4.473,14.473,0.0,***
+max ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_bin_25],10.129,2.663,4.91,15.348,0.0,***
+max ~ condition,subl_cin_04,VITALS_sys,True,condition[T.subl_cin_02],1.582,3.321,-4.928,8.091,0.634,
+max ~ condition,subl_cin_04,VITALS_sys,True,Group Var,159.46,10.685,,,,
+max ~ condition,oral_cin_18,VITALS_sys,True,Intercept,143.843,3.369,137.24,150.446,0.0,***
+max ~ condition,oral_cin_18,VITALS_sys,True,condition[T.oral_bin_25],0.656,2.537,-4.317,5.628,0.796,
+max ~ condition,oral_cin_18,VITALS_sys,True,condition[T.subl_cin_02],-7.892,3.232,-14.227,-1.557,0.015,*
+max ~ condition,oral_cin_18,VITALS_sys,True,condition[T.subl_cin_04],-9.473,2.551,-14.473,-4.473,0.0,***
+max ~ condition,oral_cin_18,VITALS_sys,True,Group Var,159.46,10.685,,,,
+auc ~ condition,oral_cin_18,VITALS_sys,True,Intercept,36323.481,765.768,34822.603,37824.359,0.0,***
+auc ~ condition,oral_cin_18,VITALS_sys,True,condition[T.oral_bin_25],70.608,388.007,-689.872,831.089,0.856,
+auc ~ condition,oral_cin_18,VITALS_sys,True,condition[T.subl_cin_02],-2831.407,493.897,-3799.427,-1863.387,0.0,***
+auc ~ condition,oral_cin_18,VITALS_sys,True,condition[T.subl_cin_04],-2308.771,388.876,-3070.954,-1546.587,0.0,***
+auc ~ condition,oral_cin_18,VITALS_sys,True,Group Var,9834733.883,3956.807,,,,
+auc ~ condition,subl_cin_04,VITALS_sys,True,Intercept,34014.71,778.89,32488.113,35541.307,0.0,***
+auc ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_cin_18],2308.771,388.876,1546.587,3070.954,0.0,***
+auc ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_bin_25],2379.379,406.757,1582.15,3176.608,0.0,***
+auc ~ condition,subl_cin_04,VITALS_sys,True,condition[T.subl_cin_02],-522.636,507.308,-1516.942,471.669,0.303,
+auc ~ condition,subl_cin_04,VITALS_sys,True,Group Var,9834733.883,3956.807,,,,
+auc ~ condition,oral_bin_25,VITALS_sys,True,Intercept,36394.089,773.207,34878.632,37909.546,0.0,***
+auc ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_02],-2902.015,506.909,-3895.538,-1908.493,0.0,***
+auc ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_04],-2379.379,406.757,-3176.608,-1582.15,0.0,***
+auc ~ condition,oral_bin_25,VITALS_sys,True,condition[T.oral_cin_18],-70.608,388.007,-831.089,689.872,0.856,
+auc ~ condition,oral_bin_25,VITALS_sys,True,Group Var,9834733.883,3956.807,,,,
+auc ~ condition,subl_cin_02,VITALS_sys,True,Intercept,33492.074,836.261,31853.032,35131.116,0.0,***
+auc ~ condition,subl_cin_02,VITALS_sys,True,condition[T.subl_cin_04],522.636,507.308,-471.669,1516.942,0.303,
+auc ~ condition,subl_cin_02,VITALS_sys,True,condition[T.oral_cin_18],2831.407,493.897,1863.387,3799.427,0.0,***
+auc ~ condition,subl_cin_02,VITALS_sys,True,condition[T.oral_bin_25],2902.015,506.909,1908.493,3895.538,0.0,***
+auc ~ condition,subl_cin_02,VITALS_sys,True,Group Var,9834733.883,3956.807,,,,
+t2max ~ condition,subl_cin_02,VITALS_sys,True,Intercept,1.479,0.49,0.518,2.439,0.003,**
+t2max ~ condition,subl_cin_02,VITALS_sys,True,condition[T.subl_cin_04],0.178,0.574,-0.947,1.302,0.757,
+t2max ~ condition,subl_cin_02,VITALS_sys,True,condition[T.oral_cin_18],-0.008,0.554,-1.094,1.078,0.989,
+t2max ~ condition,subl_cin_02,VITALS_sys,True,condition[T.oral_bin_25],0.458,0.568,-0.655,1.571,0.42,
+t2max ~ condition,subl_cin_02,VITALS_sys,True,Group Var,0.292,0.312,,,,
+t2max ~ condition,oral_bin_25,VITALS_sys,True,Intercept,1.936,0.343,1.265,2.608,0.0,***
+t2max ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_02],-0.458,0.568,-1.571,0.655,0.42,
+t2max ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_04],-0.28,0.459,-1.179,0.619,0.541,
+t2max ~ condition,oral_bin_25,VITALS_sys,True,condition[T.oral_cin_18],-0.466,0.438,-1.324,0.392,0.288,
+t2max ~ condition,oral_bin_25,VITALS_sys,True,Group Var,0.292,0.312,,,,
+t2max ~ condition,subl_cin_04,VITALS_sys,True,Intercept,1.656,0.353,0.963,2.349,0.0,***
+t2max ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_cin_18],-0.185,0.445,-1.057,0.686,0.677,
+t2max ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_bin_25],0.28,0.459,-0.619,1.179,0.541,
+t2max ~ condition,subl_cin_04,VITALS_sys,True,condition[T.subl_cin_02],-0.178,0.574,-1.302,0.947,0.757,
+t2max ~ condition,subl_cin_04,VITALS_sys,True,Group Var,0.292,0.312,,,,
+t2max ~ condition,oral_cin_18,VITALS_sys,True,Intercept,1.471,0.325,0.834,2.108,0.0,***
+t2max ~ condition,oral_cin_18,VITALS_sys,True,condition[T.oral_bin_25],0.466,0.438,-0.392,1.324,0.288,
+t2max ~ condition,oral_cin_18,VITALS_sys,True,condition[T.subl_cin_02],0.008,0.554,-1.078,1.094,0.989,
+t2max ~ condition,oral_cin_18,VITALS_sys,True,condition[T.subl_cin_04],0.185,0.445,-0.686,1.057,0.677,
+t2max ~ condition,oral_cin_18,VITALS_sys,True,Group Var,0.292,0.312,,,,
+spd ~ condition,oral_cin_18,VITALS_sys,False,Intercept,155.452,33.731,89.34,221.564,0.0,***
+spd ~ condition,oral_cin_18,VITALS_sys,False,condition[T.oral_bin_25],-13.788,49.108,-110.037,82.462,0.779,
+spd ~ condition,oral_cin_18,VITALS_sys,False,condition[T.subl_cin_02],46.542,62.831,-76.605,169.689,0.459,
+spd ~ condition,oral_cin_18,VITALS_sys,False,condition[T.subl_cin_04],29.954,49.965,-67.976,127.884,0.549,
+spd ~ condition,oral_cin_18,VITALS_sys,False,Group Var,35.858,24.195,,,,
+spd ~ condition,subl_cin_04,VITALS_sys,True,Intercept,185.406,36.95,112.986,257.826,0.0,***
+spd ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_cin_18],-29.954,49.965,-127.884,67.976,0.549,
+spd ~ condition,subl_cin_04,VITALS_sys,True,condition[T.oral_bin_25],-43.742,51.368,-144.422,56.938,0.394,
+spd ~ condition,subl_cin_04,VITALS_sys,True,condition[T.subl_cin_02],16.588,64.597,-110.019,143.195,0.797,
+spd ~ condition,subl_cin_04,VITALS_sys,True,Group Var,35.858,24.195,,,,
+spd ~ condition,oral_bin_25,VITALS_sys,True,Intercept,141.664,35.784,71.528,211.8,0.0,***
+spd ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_02],60.33,63.889,-64.891,185.55,0.345,
+spd ~ condition,oral_bin_25,VITALS_sys,True,condition[T.subl_cin_04],43.742,51.368,-56.938,144.422,0.394,
+spd ~ condition,oral_bin_25,VITALS_sys,True,condition[T.oral_cin_18],13.788,49.108,-82.462,110.037,0.779,
+spd ~ condition,oral_bin_25,VITALS_sys,True,Group Var,35.858,24.195,,,,
+spd ~ condition,subl_cin_02,VITALS_sys,False,Intercept,201.994,53.403,97.327,306.661,0.0,***
+spd ~ condition,subl_cin_02,VITALS_sys,False,condition[T.subl_cin_04],-16.588,64.597,-143.195,110.019,0.797,
+spd ~ condition,subl_cin_02,VITALS_sys,False,condition[T.oral_cin_18],-46.542,62.831,-169.689,76.605,0.459,
+spd ~ condition,subl_cin_02,VITALS_sys,False,condition[T.oral_bin_25],-60.33,63.889,-185.55,64.891,0.345,
+spd ~ condition,subl_cin_02,VITALS_sys,False,Group Var,35.858,24.195,,,,

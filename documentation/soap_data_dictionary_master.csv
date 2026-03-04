@@ -1,0 +1,27 @@
+columns,	meaning
+pID,	Patient identifier
+condition,	Drug condition of the given session
+dose_group,	Did patient receive single or double dose during the trial
+is_remit,	Did patient remit at A21?
+tp,	Timepoint
+n_days,	"Number of days since baseline; group average, not calculated for each patient "
+time,	"Number of minutes since drug administration. Numeric for measures that are cpatured during dosing sessions, empty otherwise"
+instrument,	Name of the instrument
+measure_type,	Groups together measures that are measured at the same timepoints
+measure,	Name of outcome measure
+score,	Score
+delta_score,	Change since baseline/start of dosing session
+est,	Estimate of the mean
+SE,	Standard Error
+df,	Degrees of freedom
+t.value,	t-value; in some files designated as 't'
+hedges.g,	"Hedges' g, i.e. standardized mean difference"
+p.value,	p-value; in some files designated as 'p'
+sig,	Significance of stats according to standard classification
+sum_func,	What statistics is used to summarize vitals time series
+w,	Wilcoxon rank sum test statistics
+w.p,	p-value of Wilcoxon rank sum test
+x0_bsl,	Baseline at x0
+x0_avg,	Average during x0 sessions
+x0_max,	Maximum during x0 sessions
+x0_dmax,	Maximum change from baseline during x0 sessions

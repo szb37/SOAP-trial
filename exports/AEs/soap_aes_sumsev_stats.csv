@@ -1,0 +1,17 @@
+formula,ref_level,term,est,se,z,p,ci_low,ci_high,did_converge
+aes_sumsev ~ condition,subl_cin_02,Intercept,    1.5550,    0.524,    2.969, 0.003,    0.528,    2.582,True
+aes_sumsev ~ condition,subl_cin_02,condition[T.subl_cin_04],    1.2473,    0.513,    2.430, 0.015,    0.241,    2.253,True
+aes_sumsev ~ condition,subl_cin_02,condition[T.oral_cin_18],    2.4593,    0.599,    4.103, 0.000,    1.284,    3.634,True
+aes_sumsev ~ condition,subl_cin_02,condition[T.oral_bin_25],    4.1948,    0.844,    4.973, 0.000,    2.541,    5.848,True
+aes_sumsev ~ condition,subl_cin_04,Intercept,    2.8024,    0.419,    6.680, 0.000,    1.980,    3.625,True
+aes_sumsev ~ condition,subl_cin_04,condition[T.subl_cin_02],   -1.2473,    0.513,   -2.430, 0.015,   -2.253,   -0.241,True
+aes_sumsev ~ condition,subl_cin_04,condition[T.oral_cin_18],    1.2120,    0.567,    2.139, 0.032,    0.101,    2.323,True
+aes_sumsev ~ condition,subl_cin_04,condition[T.oral_bin_25],    2.9475,    0.822,    3.585, 0.000,    1.336,    4.559,True
+aes_sumsev ~ condition,oral_bin_25,Intercept,    5.7499,    0.780,    7.375, 0.000,    4.222,    7.278,True
+aes_sumsev ~ condition,oral_bin_25,condition[T.oral_cin_18],   -1.7355,    0.742,   -2.338, 0.019,   -3.191,   -0.280,True
+aes_sumsev ~ condition,oral_bin_25,condition[T.subl_cin_04],   -2.9475,    0.822,   -3.585, 0.000,   -4.559,   -1.336,True
+aes_sumsev ~ condition,oral_bin_25,condition[T.subl_cin_02],   -4.1948,    0.844,   -4.973, 0.000,   -5.848,   -2.541,True
+aes_sumsev ~ condition,oral_cin_18,Intercept,    4.0143,    0.572,    7.024, 0.000,    2.894,    5.135,True
+aes_sumsev ~ condition,oral_cin_18,condition[T.oral_bin_25],    1.7355,    0.742,    2.338, 0.019,    0.280,    3.191,True
+aes_sumsev ~ condition,oral_cin_18,condition[T.subl_cin_04],   -1.2120,    0.567,   -2.139, 0.032,   -2.323,   -0.101,True
+aes_sumsev ~ condition,oral_cin_18,condition[T.subl_cin_02],   -2.4593,    0.599,   -4.103, 0.000,   -3.634,   -1.284,True

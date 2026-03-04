@@ -1,0 +1,145 @@
+term,formula,ref_level,measure,est,se,z,ci_low,ci_high,p,did_converge
+Intercept,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.200,0.049,4.069,0.104,0.297,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.426,0.070,6.072,0.288,0.563,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.406,0.082,4.933,0.245,0.568,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.467,0.081,5.778,0.309,0.625,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.331,0.111,2.981,0.113,0.549,0.003,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.259,0.088,2.936,0.086,0.432,0.003,True
+tp Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.040,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,EBI,0.005,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.252,0.042,5.939,0.169,0.336,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.429,0.060,7.195,0.312,0.545,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.458,0.073,6.301,0.315,0.600,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.436,0.072,6.063,0.295,0.578,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.041,0.087,0.469,-0.130,0.212,0.639,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.055,0.074,0.746,-0.090,0.201,0.456,True
+tp Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.006,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,MEQ,0.041,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.147,0.027,5.358,0.093,0.201,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.200,0.039,5.191,0.125,0.276,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.216,0.048,4.471,0.121,0.311,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.145,0.048,3.003,0.050,0.240,0.003,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,-0.077,0.058,-1.315,-0.191,0.038,0.189,True
+"C(condition, Treatment(reference=""pd2_oral_bin_1""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.000,0.051,0.001,-0.099,0.099,0.999,True
+tp Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.005,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_1""))",pd2_oral_bin_1,CEQ,0.016,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,0.626,0.050,12.530,0.528,0.724,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,-0.426,0.070,-6.072,-0.563,-0.288,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,-0.019,0.083,-0.235,-0.182,0.143,0.814,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,0.041,0.081,0.507,-0.118,0.200,0.612,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,-0.095,0.111,-0.851,-0.313,0.124,0.395,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,-0.167,0.089,-1.882,-0.341,0.007,0.060,True
+tp Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,0.040,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,EBI,0.005,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,0.681,0.042,16.306,0.599,0.763,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,-0.429,0.060,-7.195,-0.545,-0.312,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,0.029,0.072,0.403,-0.112,0.171,0.687,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,0.008,0.072,0.109,-0.132,0.148,0.913,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,-0.388,0.087,-4.469,-0.558,-0.218,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,-0.373,0.074,-5.054,-0.518,-0.229,0.000,True
+tp Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,0.006,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,MEQ,0.041,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,0.348,0.027,12.821,0.295,0.401,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,-0.200,0.039,-5.191,-0.276,-0.125,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,0.016,0.048,0.328,-0.079,0.110,0.743,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,-0.055,0.048,-1.147,-0.150,0.039,0.252,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,-0.277,0.058,-4.763,-0.391,-0.163,0.000,True
+"C(condition, Treatment(reference=""pd2_oral_bin_25""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,-0.200,0.050,-3.984,-0.299,-0.102,0.000,True
+tp Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,0.005,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""pd2_oral_bin_25""))",pd2_oral_bin_25,CEQ,0.016,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,0.667,0.064,10.407,0.542,0.793,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,-0.467,0.081,-5.778,-0.625,-0.309,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,-0.041,0.081,-0.507,-0.200,0.118,0.612,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,-0.061,0.089,-0.682,-0.235,0.114,0.495,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,-0.136,0.116,-1.173,-0.363,0.091,0.241,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,-0.208,0.094,-2.207,-0.393,-0.023,0.027,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,0.040,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,EBI,0.005,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,0.689,0.058,11.851,0.575,0.803,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,-0.436,0.072,-6.063,-0.578,-0.295,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,-0.008,0.072,-0.109,-0.148,0.132,0.913,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,0.021,0.050,0.424,-0.077,0.120,0.671,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,-0.396,0.069,-5.742,-0.531,-0.261,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,-0.381,0.052,-7.377,-0.482,-0.280,0.000,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,0.006,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,MEQ,0.041,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,0.293,0.040,7.349,0.215,0.371,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,-0.145,0.048,-3.003,-0.240,-0.050,0.003,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,0.055,0.048,1.147,-0.039,0.150,0.252,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,0.071,0.039,1.805,-0.006,0.148,0.071,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,-0.222,0.050,-4.407,-0.321,-0.123,0.000,True
+"C(condition, Treatment(reference=""soap_oral_cin_18""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,-0.145,0.041,-3.502,-0.226,-0.064,0.000,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,0.005,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_oral_cin_18""))",soap_oral_cin_18,CEQ,0.016,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,0.607,0.066,9.181,0.477,0.736,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,-0.406,0.082,-4.933,-0.568,-0.245,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,0.019,0.083,0.235,-0.143,0.182,0.814,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,0.061,0.089,0.682,-0.114,0.235,0.495,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,-0.075,0.117,-0.645,-0.304,0.154,0.519,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,-0.147,0.096,-1.541,-0.335,0.040,0.123,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,0.040,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,EBI,0.005,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,0.710,0.059,12.048,0.595,0.826,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,-0.458,0.073,-6.301,-0.600,-0.315,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,-0.029,0.072,-0.403,-0.171,0.112,0.687,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,-0.021,0.050,-0.424,-0.120,0.077,0.671,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,-0.417,0.069,-6.024,-0.553,-0.281,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,-0.402,0.053,-7.627,-0.506,-0.299,0.000,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,0.006,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,MEQ,0.041,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,0.364,0.040,9.134,0.286,0.442,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,-0.216,0.048,-4.471,-0.311,-0.121,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,-0.016,0.048,-0.328,-0.110,0.079,0.743,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,-0.071,0.039,-1.805,-0.148,0.006,0.071,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,-0.293,0.050,-5.817,-0.392,-0.194,0.000,True
+"C(condition, Treatment(reference=""soap_oral_bin_25""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,-0.216,0.041,-5.215,-0.298,-0.135,0.000,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,0.005,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_oral_bin_25""))",soap_oral_bin_25,CEQ,0.016,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.459,0.073,6.271,0.316,0.603,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,-0.259,0.088,-2.936,-0.432,-0.086,0.003,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.167,0.089,1.882,-0.007,0.341,0.060,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.147,0.096,1.541,-0.040,0.335,0.123,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.208,0.094,2.207,0.023,0.393,0.027,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.072,0.121,0.594,-0.166,0.310,0.553,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.040,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,EBI,0.005,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,0.308,0.061,5.052,0.188,0.427,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,-0.055,0.074,-0.746,-0.201,0.090,0.456,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,0.373,0.074,5.054,0.229,0.518,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,0.402,0.053,7.627,0.299,0.506,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,0.381,0.052,7.377,0.280,0.482,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,-0.015,0.071,-0.205,-0.153,0.124,0.837,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,0.006,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,MEQ,0.041,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,0.147,0.042,3.476,0.064,0.230,0.001,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,-0.000,0.051,-0.001,-0.099,0.099,0.999,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,0.200,0.050,3.984,0.102,0.299,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,0.216,0.041,5.215,0.135,0.298,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,0.145,0.041,3.502,0.064,0.226,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_04""))[T.soap_subl_cin_02]","score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,-0.077,0.053,-1.456,-0.180,0.027,0.145,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,0.005,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_04""))",soap_subl_cin_04,CEQ,0.016,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,0.531,0.100,5.336,0.336,0.726,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,-0.331,0.111,-2.981,-0.549,-0.113,0.003,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,0.095,0.111,0.851,-0.124,0.313,0.395,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,0.075,0.117,0.645,-0.154,0.304,0.519,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,0.136,0.116,1.173,-0.091,0.363,0.241,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,-0.072,0.121,-0.594,-0.310,0.166,0.553,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,0.040,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,EBI,0.005,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.293,0.076,3.854,0.144,0.442,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,-0.041,0.087,-0.469,-0.212,0.130,0.639,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.388,0.087,4.469,0.218,0.558,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.417,0.069,6.024,0.281,0.553,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.396,0.069,5.742,0.261,0.531,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.015,0.071,0.205,-0.124,0.153,0.837,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.006,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,MEQ,0.041,,,,,,True
+Intercept,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.071,0.052,1.369,-0.030,0.171,0.171,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.pd2_oral_bin_1]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.077,0.058,1.315,-0.038,0.191,0.189,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.pd2_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.277,0.058,4.763,0.163,0.391,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_oral_bin_25]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.293,0.050,5.817,0.194,0.392,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_oral_cin_18]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.222,0.050,4.407,0.123,0.321,0.000,True
+"C(condition, Treatment(reference=""soap_subl_cin_02""))[T.soap_subl_cin_04]","score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.077,0.053,1.456,-0.027,0.180,0.145,True
+tp Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.005,,,,,,True
+trial Var,"score ~ C(condition, Treatment(reference=""soap_subl_cin_02""))",soap_subl_cin_02,CEQ,0.016,,,,,,True

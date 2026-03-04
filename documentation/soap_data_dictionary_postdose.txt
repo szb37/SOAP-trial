@@ -1,0 +1,24 @@
+-measure: the outcome measure being compared
+-cond1: what conditions being compared
+  -oral_bin_25: 25mg oral psilocybin
+  -oral_cin_18: 17.5mg oral psilocin
+  -subl_cin_02: 2.18mg sublingual psilocin
+  -subl_cin_04: 4.36mg sublingual psilocin
+  -subl_cin_08: 8g sublingual psilocin
+-cond2: what conditions being compared
+  -same as for cond1
+-n: sample size of the given comparison
+-t: t stat of paired t-test
+-p_ttest: p-value of paired t-test
+-sig_ttest: significance mark
+-p_ttest_adj: p-value of paired t-test adjusted for multiple measures with Bonferroni
+-sig_ttest_adj: significance mark of the adjusted t-test 
+-w: w stat of paired Wilcoxon test
+-p_wilcoxon: p-value of paired Wilcoxon test
+-sig_wilcoxon: significance mark of Wilcoxon test
+-p_wilcoxon_adj: p-value of paired Wilcoxon adjusted for multiple measures with Bonferroni
+-sig_wilcoxon_adj: significance mark of the adjusted Wilcoxon test
+-cohensD: Cohens' D, i.e. standardized mean difference
+
+
+
